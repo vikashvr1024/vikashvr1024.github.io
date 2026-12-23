@@ -302,15 +302,6 @@ main {
   box-shadow: 0 0 0 3px rgba(24, 141, 0, 0.15);
 }
 
-/* ---------- about ---------- */
-
-.about {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-top: 50px;
-}
-
 /* ---------- work experience ---------- */
 
 .experience {
@@ -1138,11 +1129,6 @@ main {
   .badge__dot {
     width: 6px;
     height: 6px;
-  }
-
-  /* about */
-  .about {
-    margin-top: 70px;
   }
 
   /* experience */
