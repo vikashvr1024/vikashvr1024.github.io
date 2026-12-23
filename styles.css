@@ -236,10 +236,12 @@ main {
   min-height: 100vh;
   min-height: 100svh;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   gap: 24px;
   padding-top: 138px;
   padding-bottom: 40px;
+  text-align: center;
 }
 
 .hero__portrait {
@@ -280,6 +282,7 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 10px;
 }
 
