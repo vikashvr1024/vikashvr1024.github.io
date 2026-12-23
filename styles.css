@@ -233,9 +233,13 @@ main {
 
 .hero {
   display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
   flex-direction: column;
+  justify-content: center;
   gap: 24px;
   padding-top: 138px;
+  padding-bottom: 40px;
 }
 
 .hero__portrait {
